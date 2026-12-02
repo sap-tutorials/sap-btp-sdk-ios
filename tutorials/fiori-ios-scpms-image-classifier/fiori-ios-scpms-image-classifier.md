@@ -363,13 +363,15 @@ Please take the sample code from the [SAP API Business Hub](https://api.sap.com)
 Let's implement a method which will connect to the API and send an image with it.
 Please add the following method to your class:
 
+> Replace `<YOUR_SANDBOX_API_KEY>` in the `APIKey` header below with your own API key from the sandbox system in [SAP API Business Hub](https://api.sap.com) before running the app.
+
 ```swift
 private func sendImage(image: UIImage, filename: String) {
   //adding request headers
    let boundary = "Boundary-\(UUID().uuidString)"
    let headers = [
        "Accept": "application/json",
-       "APIKey": "0dj0kYVf4a7CK6AXKk5JLcBtdoAm7NWB",
+       "APIKey": "<YOUR_SANDBOX_API_KEY>",
        "Content-Type": "multipart/form-data; boundary=\(boundary)"
    ]
 
