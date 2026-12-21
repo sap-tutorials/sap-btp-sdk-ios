@@ -1,0 +1,30 @@
+[VALIDATE_7]
+###Rule
+single-choice
+
+###Question
+What file does SAP Mobile Services need to configure the APNS Endpoint?
+Select the correct one.
+
+###Match
+@stored-in-ims
+[ ] .cer
+[ ] .pem
+[ ] .p12
+[ ] .p7b
+[VALIDATE_7]
+
+[VALIDATE_8]
+###Rule
+multiple-choice
+
+###Question
+Which types of APNS authentication are supported by SAP Mobile Services?
+
+###Match
+@stored-in-ims
+[ ] SAML
+[ ] Token
+[ ] OAuth
+[ ] Certificate
+[VALIDATE_8]

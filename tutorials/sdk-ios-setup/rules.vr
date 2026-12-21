@@ -1,0 +1,29 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What is the extension type of the file used to launch the installer?
+
+###Match
+@stored-in-ims
+[ ] .zip
+[ ] .pkg
+[ ] .swift
+[ ] .btp
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+Which of the following buttons can be seen in the Manage Accounts screen?
+
+###Match
+@stored-in-ims
+[ ] Back
+[ ] Create
+[ ] Add New...
+[ ] Delete
+[VALIDATE_4]

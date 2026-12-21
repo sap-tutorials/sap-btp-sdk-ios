@@ -1,0 +1,12 @@
+[VALIDATE_9]
+###Rule
+single-choice
+
+###Question
+Why can't you use the camera on the simulator?
+
+###Match
+@stored-in-ims
+[ ] It doesn't have a camera
+[ ] The info.plist entitlement gets ignored by the simulator
+[VALIDATE_9]

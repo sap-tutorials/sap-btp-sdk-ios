@@ -1,0 +1,12 @@
+[VALIDATE_9]
+###Rule
+single-choice
+
+###Question
+Do you think the shared key store will work across multiple devices ?
+
+###Match
+@stored-in-ims
+[ ] Yes
+[ ] No
+[VALIDATE_9]

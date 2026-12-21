@@ -1,0 +1,14 @@
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Which is the correct override method to create items for the menu bar? 
+
+###Match
+@stored-in-ims
+[ ] buildMenuItem(with:)
+[ ] buildMenu(with:)
+[ ] insertChild(at:)
+[ ] UIMenuItem()
+[VALIDATE_4]

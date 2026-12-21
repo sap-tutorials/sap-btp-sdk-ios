@@ -1,0 +1,10 @@
+[VALIDATE_4]
+###Rule
+exact-match
+
+###Question
+What protocol conformance is necessary to handle search inputs of the user? Please enter the protocol name below.
+
+###Match
+@stored-in-ims
+[VALIDATE_4]

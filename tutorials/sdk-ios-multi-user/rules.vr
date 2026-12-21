@@ -1,0 +1,30 @@
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+### Question
+For which of the following application types can the Shared Devices feature or Multi-User mode be enabled?
+
+### Match
+- [ ] Online Only
+- [ ] Offline Only
+- [x] Both Online & Offline
+- [ ] Neither
+
+[VALIDATE_2]
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+Which of the following security feature is permitted for multi-user support:
+
+###Match
+@stored-in-ims
+[ ] No Passcode Policy
+[ ] Biometric Authentication
+[ ] No Auth authentication type
+[ ] Customised Passcode Policy
+[VALIDATE_6]

@@ -1,0 +1,12 @@
+[VALIDATE_8]
+###Rule
+single-choice
+
+###Question
+What do you think will happen when you did not generate a french translation?
+
+###Match
+@stored-in-ims
+[ ] The app will default to english
+[ ] The app does not show any texts anymore
+[VALIDATE_8]

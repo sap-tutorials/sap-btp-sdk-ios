@@ -1,0 +1,12 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Why is it so important to label the folders which contain your machine learning data? Please check the correct answer below.
+
+###Match
+@stored-in-ims
+[ ] It's not important at all!
+[ ] Create ML uses this particular folder structure to train the model so it will understand the different categories it has been trained in.
+[VALIDATE_3]

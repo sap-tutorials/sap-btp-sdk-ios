@@ -1,0 +1,46 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Multiple 'Loggers' can exist at the same time in one class because they are organized hierarchically.
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_2]
+
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+Which of these log levels can be selected?
+
+###Match
+@stored-in-ims
+[ ] None
+[ ] Fatal
+[ ] Creation
+[ ] Debug
+[ ] Path
+[VALIDATE_4]
+
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+Which time frame can be selected for log files?
+
+###Match
+@stored-in-ims
+[ ] Last 3 Hours
+[ ] Last 3 Days
+[ ] Last 3 Months
+[ ] Last 3 Years
+[VALIDATE_6]
+
