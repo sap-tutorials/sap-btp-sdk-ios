@@ -1,0 +1,14 @@
+[VALIDATE_11]
+###Rule
+single-choice
+
+###Question
+What is the name of the feature on SAP Mobile Services to view and change AR Scenes?
+
+###Match
+@stored-in-ims
+[ ] AR Scene Navigator
+[ ] Mobile AR Manager
+[ ] AR Scene Viewer
+[ ] Mobile Augmented Reality
+[VALIDATE_11]

@@ -1,0 +1,13 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+In which class do you have to change code in order to make your new initial view controller visible when running your app?
+Please select the correct answer.
+
+###Match
+@stored-in-ims
+[ ] ApplicationUIManager
+[ ] ApplicationUIHandler
+[VALIDATE_3]

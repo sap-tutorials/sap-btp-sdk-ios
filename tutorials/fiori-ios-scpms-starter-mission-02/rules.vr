@@ -1,0 +1,13 @@
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+Which cell class did you use to display a UICollectionView inside a Table View. Select the right answer.
+
+###Match
+@stored-in-ims
+[ ] FUICollectionViewTableViewCell
+[ ] FUICollectionTableViewCell
+[ ] FUICollectionItemTableViewCell
+[VALIDATE_6]

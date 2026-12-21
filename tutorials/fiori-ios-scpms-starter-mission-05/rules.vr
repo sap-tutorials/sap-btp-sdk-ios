@@ -1,0 +1,15 @@
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What are the two UI technologies you can build iOS as well as macOS apps with? Select the correct answers.
+
+###Match
+@stored-in-ims
+[ ] Swift & Objective-C
+[ ] AppKit & ARKit
+[ ] UIKit & AppKit
+[ ] UIKit & SwiftUI
+[VALIDATE_4]
