@@ -1,0 +1,12 @@
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+What is the control inside the Profile Header called for making phone calls, emails and text message called? Please select the correct answer.
+
+###Match
+@stored-in-ims
+[ ] FUIActivityControl
+[ ] FUIContactControl
+[VALIDATE_6]

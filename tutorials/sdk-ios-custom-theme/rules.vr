@@ -1,0 +1,55 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+If custom theming is enabled, at least one theme must be available for user selection.
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_3]
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+To add a new theme, a dark and light layout has to be uploaded.
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_5]
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+Under which tab can you find the Anonymous Access option.
+
+###Match
+@stored-in-ims
+[ ] Info
+[ ] APIs
+[ ] Attestation
+[ ] Security
+[VALIDATE_6]
+
+[VALIDATE_11]
+###Rule
+multiple-choice
+
+###Question
+A custom theme cannot be applied to which of the following UI elements:
+
+###Match
+@stored-in-ims
+[ ] OS Managed Screens
+[ ] List Item
+[ ] In App Browser Pages
+[ ] Buttons
+[VALIDATE_11]

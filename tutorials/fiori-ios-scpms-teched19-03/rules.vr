@@ -1,0 +1,12 @@
+[VALIDATE_7]
+###Rule
+single-choice
+
+###Question
+What is the correct method to prepare a navigation from one View Controller to another? Please select the correct answer.
+
+###Match
+@stored-in-ims
+[ ] performSegue(withIdentifier:sender:)
+[ ] prepare(for:sender:)
+[VALIDATE_7]

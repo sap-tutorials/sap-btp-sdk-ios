@@ -1,0 +1,42 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which of the following features cannot be disabled for a native application?
+
+###Match
+@stored-in-ims
+[ ] Mobile Augmented Reality
+[ ] Mobile Settings Exchange
+[ ] Mobile Sample OData ESPM
+[ ] Mobile Settings Exchange
+[VALIDATE_1]
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+SAP BTP SDK Assistant for iOS can create a ready to run application only for the Mobile Sample OData ESPM service.
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_3]
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+The toast message text in case of Online & Offline scenarios are:
+
+###Match
+@stored-in-ims
+[ ] Created & Created
+[ ] Created & Updated
+[ ] Updated & Created
+[ ] Updated & Updated
+[VALIDATE_6]

@@ -1,0 +1,12 @@
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Do you need to be authenticated in order to access the apple-app-site-association file?
+
+###Match
+@stored-in-ims
+[ ] Yes
+[ ] No
+[VALIDATE_5]

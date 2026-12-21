@@ -1,0 +1,14 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+What is the great advantage of using Core ML models in your app? Please select the correct 3 answers.
+
+###Match
+@stored-in-ims
+[ ] Low-Latency response times
+[ ] High level of user privacy
+[ ] Almost Real-time predictions
+[ ] You can train your model directly on device
+[VALIDATE_2]
